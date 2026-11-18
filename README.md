@@ -1,5 +1,5 @@
 # Overview
-This project analyzes the data job market with a focus on Data Analyst roles, with the goal of identifying high-demand and high-paying skills that lead to better job opportunities.
+This project analyzes the data job market with a focus on Data Analyst roles, with the goal of identifying high-demand and high-paying skills that lead to better job opportunities. 
 
 The dataset is sourced from Luke Barousse’s Python course, containing job posting information such as job titles, salaries, locations, and required skills. Using Python-based analysis and visualization, the project investigates skill demand patterns, salary trends, and the best skill combinations for Data Analysts who want to maximize career growth.
 
